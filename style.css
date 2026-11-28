@@ -1730,7 +1730,7 @@ strong {
 /* Word Cloud */
 .cloud-section {
   background: #3a6140;
-  padding: calc(4.5rem - 8px) 8rem calc(5rem - 8px);
+  padding: calc(2.5rem - 8px) 8rem calc(3rem - 8px);
   text-align: center;
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
@@ -2730,7 +2730,6 @@ a.contact-detail-row__value:hover { color: var(--forest); }
   .who-main__heading { font-size: clamp(1.2rem, 6vw, 1.6rem) !important; margin-bottom: 1rem !important; }
   .who-main p { font-size: 1.15rem !important; line-height: 1.75 !important; }
   .who-aside { padding: 0.75rem 1.25rem 1.5rem !important; margin-top: 0 !important; border-top: 1px solid var(--border) !important; display: flex !important; flex-direction: column !important; }
-  .who-aside__heading { order: -1 !important; }
   .who-aside__quote { display: none !important; }
   .who-aside__quote {
     font-family: 'Mulish', sans-serif !important;
@@ -2738,7 +2737,7 @@ a.contact-detail-row__value:hover { color: var(--forest); }
     font-size: 1.1rem !important;
     color: var(--forest) !important;
   }
-  .who-aside__heading { font-size: 0.85rem !important; letter-spacing: 0.15em !important; margin-top: 0 !important; margin-bottom: 0.75rem !important; border-bottom: none !important; }
+  .who-aside__heading { font-size: 0.85rem !important; letter-spacing: 0.15em !important; margin-top: 2rem !important; margin-bottom: 0.75rem !important; border-bottom: none !important; }
   .who-aside__heading::after { display: none !important; }
   .who-aside__quote::after { content: none !important; display: none !important; }
   .who-aside__quote::before { display: none !important; }
