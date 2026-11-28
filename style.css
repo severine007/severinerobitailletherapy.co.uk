@@ -3123,4 +3123,32 @@ a.contact-detail-row__value:hover { color: var(--forest); }
 }
 
 /* FAQ question headings wrapping the accordion buttons */
+/* ════════════════════════════════════════════
+   FEES PAGE: full-width info + two locations
+   ════════════════════════════════════════════ */
+.fees-layout { border-bottom: 1px solid var(--border); }
+.fees-info { background: var(--off-white); padding: 4.5rem 5rem 3.5rem; border-bottom: 1px solid var(--border); }
+.fees-info > * { max-width: 62rem; margin-left: auto; margin-right: auto; }
+.fees-info h2:not(:first-child) { margin-top: 2.5rem; }
+.fees-layout p {
+  font-family: 'Mulish', sans-serif;
+  font-size: 1.05rem;
+  color: #3d3d3d;
+  line-height: 1.85;
+  margin-bottom: 1rem;
+}
+.fees-layout a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.fees-layout .fees-intro { padding: 2rem 5rem; margin: 0; text-align: center; border-bottom: 1px solid var(--border); }
+.fees-locations { display: grid; grid-template-columns: 1fr 1fr; }
+.fees-location { display: flex; flex-direction: column; padding: 3.5rem 5rem; }
+.fees-location + .fees-location { border-left: 1px solid var(--border); }
+.fees-location__map { width: 100%; height: 240px; margin: auto 0 0.9rem; border: 1px solid var(--border); filter: saturate(0.7); }
+
+@media (max-width: 900px) {
+  .fees-info, .fees-location { padding: 1.75rem 1.25rem; }
+  .fees-layout .fees-intro { padding: 1.25rem; }
+  .fees-locations { grid-template-columns: 1fr; }
+  .fees-location + .fees-location { border-left: none; border-top: 1px solid var(--border); }
+  .fees-layout p { font-size: 1.15rem; line-height: 1.75; }
+}
 .faq-q { margin: 0; font: inherit; }
