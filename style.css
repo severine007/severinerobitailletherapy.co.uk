@@ -3187,7 +3187,7 @@ a.contact-detail-row__value:hover { color: var(--forest); }
   .outdoor-section { grid-template-columns: 1fr; }
   .outdoor-section__image { height: 260px; min-height: 0; contain: none; }
   .outdoor-section__text { padding: 1.5rem 1.25rem; }
-  
+  }
 /* Three room detail photos in the green section */
 .room-details { margin: 2.5rem 0 0; }
 .room-details__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 900px; margin: 0 auto; }
