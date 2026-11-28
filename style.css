@@ -3150,4 +3150,53 @@ a.contact-detail-row__value:hover { color: var(--forest); }
   .fees-location + .fees-location { border-left: none; border-top: 1px solid var(--border); }
   .fees-layout p { font-size: 1.15rem; line-height: 1.75; }
 }
+
+/* ════════════════════════════════════════════
+   HOME PAGE: new layout
+   ════════════════════════════════════════════ */
+.accepting-bar { background: #f0f5f0 !important; }
+.home-help { border-bottom: 1px solid var(--border); }
+.outdoor-section { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); background: #f0f5f0; }
+.outdoor-section__image { display: block; width: 100%; min-height: 580px; contain: size; object-fit: cover; object-position: center 60%; }
+.outdoor-section__text { align-self: center; padding: 3rem 5rem; }
+.outdoor-section__text p { font-family: 'Mulish', sans-serif; font-size: 1.15rem; line-height: 1.85; color: #3d3d3d; margin-bottom: 1.1rem; }
+.outdoor-section__text a { color: var(--forest); }
+.hero__bacp { display: block; width: 150px; height: auto; border: 1px solid var(--border); margin: 0 0 2rem; }
+.approach-section { display: block; }
+
+@media (min-width: 769px) {
+  .hero { min-height: 700px; border-bottom: 32px solid #fff; }
+  .hero__panel { flex: 1 1 0 !important; width: auto !important; min-width: 0 !important; box-shadow: none; justify-content: center; padding: 3rem 5rem; }
+  .hero__panel > * { width: 100%; max-width: 600px; }
+  .hero__panel > .hero__bacp { width: 150px; }
+  .hero__meta { margin-bottom: 1.5rem; padding-bottom: 1rem; }
+  .hero__cta { border-top: 0; padding-top: 0; }
+  .hero__forest { flex: 0 0 40% !important; }
+  .hero__forest img { position: absolute; inset: 0; object-position: center 22%; }
+  .home-help .who-main { columns: 2; column-gap: 5rem; padding: 3.5rem 5rem 2.5rem; border-right: 0; }
+  .home-help .who-main__heading { column-span: all; }
+  .home-help .who-main p { break-inside: avoid; }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  .hero__panel { padding: 2.5rem !important; }
+}
+
+@media (max-width: 768px) {
+  .hero__bacp { width: 130px; margin: 0 0 1.25rem; }
+  .outdoor-section { grid-template-columns: 1fr; }
+  .outdoor-section__image { height: 260px; min-height: 0; contain: none; }
+  .outdoor-section__text { padding: 1.5rem 1.25rem; }
+  
+/* Three room detail photos in the green section */
+.room-details { margin: 2.5rem 0 0; }
+.room-details__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 900px; margin: 0 auto; }
+.room-details__row img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.room-details figcaption { margin-top: 1rem; text-align: center; font-family: 'Mulish', sans-serif; font-size: 0.95rem; color: rgba(255,255,255,0.85); }
+
+@media (max-width: 768px) {
+  .room-details { margin-top: 1.5rem; }
+  .room-details__row { gap: 0.5rem; }
+}
+.approach-section { display: block; }
 .faq-q { margin: 0; font: inherit; }
