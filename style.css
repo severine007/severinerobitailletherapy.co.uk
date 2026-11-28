@@ -3128,7 +3128,7 @@ a.contact-detail-row__value:hover { color: var(--forest); }
    ════════════════════════════════════════════ */
 .fees-layout { border-bottom: 1px solid var(--border); }
 .fees-info { background: var(--off-white); padding: 4.5rem 5rem 3.5rem; border-bottom: 1px solid var(--border); }
-.fees-info > * { max-width: 46rem; margin-left: auto; margin-right: auto; }
+.fees-info > * { max-width: 62rem; margin-left: auto; margin-right: auto; }
 .fees-info h2:not(:first-child) { margin-top: 2.5rem; }
 .fees-layout p {
   font-family: 'Mulish', sans-serif;
