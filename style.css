@@ -3128,7 +3128,7 @@ a.contact-detail-row__value:hover { color: var(--forest); }
    ════════════════════════════════════════════ */
 .fees-layout { border-bottom: 1px solid var(--border); }
 .fees-info { background: var(--off-white); padding: 4.5rem 5rem 3.5rem; border-bottom: 1px solid var(--border); }
-.fees-info > * { max-width: 62rem; margin-left: auto; margin-right: auto; }
+.fees-info > * { max-width: 46rem; margin-left: auto; margin-right: auto; }
 .fees-info h2:not(:first-child) { margin-top: 2.5rem; }
 .fees-layout p {
   font-family: 'Mulish', sans-serif;
@@ -3142,8 +3142,8 @@ a.contact-detail-row__value:hover { color: var(--forest); }
 .fees-locations { display: grid; grid-template-columns: 1fr 1fr; }
 .fees-location { display: flex; flex-direction: column; padding: 3.5rem 5rem; }
 .fees-location + .fees-location { border-left: 1px solid var(--border); }
-.fees-location__map { width: 100%; height: 240px; margin: auto 0 0.9rem; border: 1px solid var(--border); filter: saturate(0.7); }
-
+.fees-location > a { margin-bottom: 0.9rem; }
+.fees-location__map { width: 100%; height: 240px; margin: auto 0 0; border: 1px solid var(--border); filter: saturate(0.7); }
 @media (max-width: 900px) {
   .fees-info, .fees-location { padding: 1.75rem 1.25rem; }
   .fees-layout .fees-intro { padding: 1.25rem; }
