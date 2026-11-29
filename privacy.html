@@ -53,8 +53,8 @@
     <a href="contact.html">Contact</a>
     <a href="contact.html" class="mobile-nav-cta">Book Free Call</a>
   </div>
-
-  <div id="main-content" class="page-hero">
+  <main id="main-content">
+<div class="page-hero">
     <div>
       <div class="page-hero__eyebrow">Privacy Notice</div>
       <h1 class="page-hero__title">Privacy Notice</h1>
@@ -145,7 +145,7 @@
     <p>If you have any complaint about how I handle your personal data please do not hesitate to get in touch with me by emailing to the contact details given above. I will acknowledge your complaint within 30 days and aim to respond in full without undue delay. If you want to make a formal complaint about the way I have processed your personal information you can contact the ICO which is the statutory body that oversees data protection law in the UK: <a href="https://ico.org.uk/make-a-complaint" target="_blank" rel="noopener">ico.org.uk/make-a-complaint</a>.</p>
 
   </div>
-
+  </main>
   <footer class="site-footer">
     <div class="footer-1__top">
       <div class="footer-1__col">
@@ -207,6 +207,13 @@
         ham.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       };
       ham.addEventListener('click', toggleMenu);
+      // Escape closes the menu and returns focus to the menu button
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu();
+    ham.focus();
+  }
+});
       ham.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
