@@ -276,9 +276,9 @@
     </div>
        <figure class="room-details">
       <div class="room-details__row">
-        <img src="images/berkhamsted-detail-1.jpeg" alt="Detail of the Berkhamsted therapy room" loading="lazy">
-        <img src="images/berkhamsted-detail-2.jpeg" alt="Detail of the Berkhamsted therapy room" loading="lazy">
-        <img src="images/berkhamsted-detail-3.jpeg" alt="Detail of the Berkhamsted therapy room" loading="lazy">
+        <img src="images/berkhamsted-detail-1.jpeg" alt="Detail of the Berkhamsted therapy room" <img src="images/berkhamsted-detail-1.jpeg" alt="Bluebells carpeting the ground beneath trees in spring woodland" loading="lazy">
+<img src="images/berkhamsted-detail-2.jpeg" alt="Gold mandala flower design on a dark blue wall" loading="lazy">
+<img src="images/berkhamsted-detail-3.jpeg" alt="Therapy room with two armchairs facing each other, an orange patterned rug, house plants and a carved fireplace" loading="lazy">
       </div>
     </figure>
   </div>
@@ -356,6 +356,13 @@
         ham.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       };
       ham.addEventListener('click', toggleMenu);
+      // Escape closes the menu and returns focus to the menu button
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu();
+    ham.focus();
+  }
+});
       ham.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
