@@ -2651,7 +2651,6 @@ a.contact-detail-row__value:hover { color: var(--forest); }
     padding: 1.75rem 1.25rem 2rem;
     box-shadow: none;
   }
-  .hero__meta     { display: none !important; }
   .hero__name     { font-size: clamp(1rem, 5vw, 1.4rem) !important; }
   .hero__creds    { font-size: clamp(0.55rem, 2.8vw, 0.72rem) !important; }
   .hero__tag      { font-size: clamp(0.6rem, 2.8vw, 0.8rem) !important; }
